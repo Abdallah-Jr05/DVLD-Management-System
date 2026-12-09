@@ -1,0 +1,658 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="pbWelcome.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="pbWelcome.Location" type="System.Drawing.Point, System.Drawing">
+    <value>95, 459</value>
+  </data>
+  <data name="pbWelcome.Size" type="System.Drawing.Size, System.Drawing">
+    <value>278, 97</value>
+  </data>
+  <data name="pbWelcome.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="pbWelcome.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;pbWelcome.Name" xml:space="preserve">
+    <value>pbWelcome</value>
+  </data>
+  <data name="&gt;&gt;pbWelcome.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pbWelcome.Parent" xml:space="preserve">
+    <value>pnlLogo</value>
+  </data>
+  <data name="&gt;&gt;pbWelcome.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="pbLogo.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="pbLogo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>-147, -109</value>
+  </data>
+  <data name="pbLogo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>764, 665</value>
+  </data>
+  <data name="pbLogo.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="pbLogo.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pbLogo.Name" xml:space="preserve">
+    <value>pbLogo</value>
+  </data>
+  <data name="&gt;&gt;pbLogo.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pbLogo.Parent" xml:space="preserve">
+    <value>pnlLogo</value>
+  </data>
+  <data name="&gt;&gt;pbLogo.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="pnlLogo.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="pnlLogo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="pnlLogo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>507, 582</value>
+  </data>
+  <data name="pnlLogo.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;pnlLogo.Name" xml:space="preserve">
+    <value>pnlLogo</value>
+  </data>
+  <data name="&gt;&gt;pnlLogo.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlLogo.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pnlLogo.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="txtUserName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 13.8pt</value>
+  </data>
+  <data name="txtUserName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>784, 248</value>
+  </data>
+  <data name="txtUserName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 34</value>
+  </data>
+  <data name="txtUserName.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;txtUserName.Name" xml:space="preserve">
+    <value>txtUserName</value>
+  </data>
+  <data name="&gt;&gt;txtUserName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtUserName.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtUserName.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="lblUserName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblUserName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Tai Le, 13.8pt, style=Bold</value>
+  </data>
+  <data name="lblUserName.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblUserName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>572, 253</value>
+  </data>
+  <data name="lblUserName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 29</value>
+  </data>
+  <data name="lblUserName.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lblUserName.Text" xml:space="preserve">
+    <value>User Name:</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.Name" xml:space="preserve">
+    <value>lblUserName</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblUserName.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="lblPassword.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPassword.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Tai Le, 13.8pt, style=Bold</value>
+  </data>
+  <data name="lblPassword.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblPassword.Location" type="System.Drawing.Point, System.Drawing">
+    <value>572, 315</value>
+  </data>
+  <data name="lblPassword.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 29</value>
+  </data>
+  <data name="lblPassword.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="lblPassword.Text" xml:space="preserve">
+    <value>Password:</value>
+  </data>
+  <data name="&gt;&gt;lblPassword.Name" xml:space="preserve">
+    <value>lblPassword</value>
+  </data>
+  <data name="&gt;&gt;lblPassword.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblPassword.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblPassword.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="txtPassword.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 13.8pt</value>
+  </data>
+  <data name="txtPassword.Location" type="System.Drawing.Point, System.Drawing">
+    <value>784, 310</value>
+  </data>
+  <data name="txtPassword.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 34</value>
+  </data>
+  <data name="txtPassword.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;txtPassword.Name" xml:space="preserve">
+    <value>txtPassword</value>
+  </data>
+  <data name="&gt;&gt;txtPassword.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtPassword.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtPassword.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="chbRemember.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="chbRemember.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="chbRemember.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Tai Le, 12pt, style=Bold</value>
+  </data>
+  <data name="chbRemember.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="chbRemember.Location" type="System.Drawing.Point, System.Drawing">
+    <value>784, 361</value>
+  </data>
+  <data name="chbRemember.Size" type="System.Drawing.Size, System.Drawing">
+    <value>173, 30</value>
+  </data>
+  <data name="chbRemember.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="chbRemember.Text" xml:space="preserve">
+    <value>Remember Me.</value>
+  </data>
+  <data name="&gt;&gt;chbRemember.Name" xml:space="preserve">
+    <value>chbRemember</value>
+  </data>
+  <data name="&gt;&gt;chbRemember.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;chbRemember.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;chbRemember.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="lblTitle.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTitle.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Tai Le, 19.8000011pt, style=Bold</value>
+  </data>
+  <data name="lblTitle.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblTitle.Location" type="System.Drawing.Point, System.Drawing">
+    <value>735, 171</value>
+  </data>
+  <data name="lblTitle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>190, 44</value>
+  </data>
+  <data name="lblTitle.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="lblTitle.Text" xml:space="preserve">
+    <value>User Login</value>
+  </data>
+  <data name="&gt;&gt;lblTitle.Name" xml:space="preserve">
+    <value>lblTitle</value>
+  </data>
+  <data name="&gt;&gt;lblTitle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTitle.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblTitle.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="pbLogin.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="pbLogin.Location" type="System.Drawing.Point, System.Drawing">
+    <value>856, 441</value>
+  </data>
+  <data name="pbLogin.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 46</value>
+  </data>
+  <data name="pbLogin.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="pbLogin.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;pbLogin.Name" xml:space="preserve">
+    <value>pbLogin</value>
+  </data>
+  <data name="&gt;&gt;pbLogin.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pbLogin.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pbLogin.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="pbTitle.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="pbTitle.Location" type="System.Drawing.Point, System.Drawing">
+    <value>728, 23</value>
+  </data>
+  <data name="pbTitle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>203, 145</value>
+  </data>
+  <data name="pbTitle.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="pbTitle.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;pbTitle.Name" xml:space="preserve">
+    <value>pbTitle</value>
+  </data>
+  <data name="&gt;&gt;pbTitle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pbTitle.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pbTitle.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="pictureBox1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="pictureBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>743, 310</value>
+  </data>
+  <data name="pictureBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>35, 34</value>
+  </data>
+  <data name="pictureBox1.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="pictureBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Name" xml:space="preserve">
+    <value>pictureBox1</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="pbUserName.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="pbUserName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>743, 248</value>
+  </data>
+  <data name="pbUserName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>35, 34</value>
+  </data>
+  <data name="pbUserName.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="pbUserName.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;pbUserName.Name" xml:space="preserve">
+    <value>pbUserName</value>
+  </data>
+  <data name="&gt;&gt;pbUserName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pbUserName.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pbUserName.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="btnClose.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnClose.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1070, 23</value>
+  </data>
+  <data name="btnClose.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 46</value>
+  </data>
+  <data name="btnClose.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Name" xml:space="preserve">
+    <value>btnClose</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnClose.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnClose.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="btnLogin.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnLogin.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt, style=Bold</value>
+  </data>
+  <data name="btnLogin.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnLogin.Location" type="System.Drawing.Point, System.Drawing">
+    <value>937, 441</value>
+  </data>
+  <data name="btnLogin.Size" type="System.Drawing.Size, System.Drawing">
+    <value>127, 46</value>
+  </data>
+  <data name="btnLogin.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="btnLogin.Text" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.Name" xml:space="preserve">
+    <value>btnLogin</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnLogin.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="epCheck.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>8, 16</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1154, 582</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Login Screen</value>
+  </data>
+  <data name="&gt;&gt;epCheck.Name" xml:space="preserve">
+    <value>epCheck</value>
+  </data>
+  <data name="&gt;&gt;epCheck.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ErrorProvider, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>frmLogin</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="epCheck.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAICAAAAEAIACoEAAAFgAAACgAAAAgAAAAQAAAAAEAIAAAAAAAABAAABILAAASCwAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAIAAAACAAAAAgAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAA
+        AAEAAAABAAAAAQAAAAIAAAACAAAAAgAAAAIAAAACAAAAAgAAAAIAAAACAAAAAgAAAAIAAAACAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAATc3NwhUVFQWT09PGU5OThlRUVEZVlZWGldXVxpXV1caXV1dGmBg
+        YBtgYGAbYmFhG2dnZhxnZ2YcZGNiHWJiYR9iYmAgYWBeIGFgXiBlY2EiZGNgImJgXSJkYl4iZ2RgImpn
+        YBw6ODQIAAAAAAAAAAAAAAAAAAAAAAAAAAD///8Az8/PNfDw8K/w8PC88PDwu+/v77zw8PC+8PDwvvDw
+        8L7w8PC/8PDwwPDw78Dw7+/B8PDvw+/u7sPu7ezD7ezqxezq6Mbq6ObG6Obix+fk4Mnk4NzJ4N3Xyd3Y
+        0crZ1MvN0szBsJqVjST///8AAAAAAAAAAAAAAAAAAAAAAP///wDY2NhF/f398P39/v/5+fn/9vb3//f3
+        9//4+Pj/+vr6//v7/P/5+Pn/9/f3//n5+f/6+fn/+Pf3//b29f/08/L/8/Lx//Py8P/y8e7/8e/t/+/t
+        6f/r6OP/6ubg/+nk3f/g29Pbop2XKf///wAAAAAAAAAAAAAAAAAAAAAA////AM/MwD728+bs8Ozg/9/c
+        0f/X1Mr/2NXL/9rXzf/h3tP/5OLX/93b0P/Z1sz/4N7T/+Pg1f/d2s//2tfM/9jVyv/W1Mj/2dbK/9vX
+        y//e2s3/3dnL/9vWx//i3Mz/6eLQ/+LbyNSdl4ok////AAAAAAAAAAAAAAAAAAAAAAD///8Axb+iOe7o
+        yund17z/iYV0/2toW/9xbmD/gn9u/5SQff+7tp//hYFw/3l1Zv+emoX/tK+Y/4B9bP+YlID/dXJi/2pn
+        WP+UkHz/j4p3/6Cahf+wqpL/hoBu/8zEp//p373/4ti2z5OMdCD///8AAAAAAAAAAAAAAAAAAAAAAP//
+        /wC/uZ8z7ujN5NbQuP9FQzv/XFlP/398bv9jYFb/TUtC/3VyZf88OzT/SEY+/2BdU/9kYVb/REI6/0xK
+        Qf9aWE7/eHVn/z08NP89OzT/ZGFV/1xaTv9YVkr/1c6z/+zkxf/l3b7Ii4ZyHP///wAAAAAAAAAAAAAA
+        AAAAAAAA////ALaxmy3u6NDe19K9/0NCO/9IRj//amhd/2pnXP8pKCT/MTAr/0tKQv9UUkr/Liwo/ywr
+        J/9UUUn/Ozo0/52aiv/Cvan/R0U+/ycmIv8wLyr/Kikl/3RxZP/c1r3/7ufM/+jhxsKKhXUY////AAAA
+        AAAAAAAAAAAAAAAAAAD///8AsKuYJ+/p09jd2MX/SEdB/2FeVv+HhHj/cW9l/z8+OP96eG3/ODcy/0ZE
+        Pv9RT0j/b25j/zg3Mv9FQz3/cW9k/5OQgv9BQDr/Pz44/1ZUTP9qZ13/R0U+/9nUv//y7NT/6uPMu4WB
+        cxT///8AAAAAAAAAAAAAAAAAAAAAAP///wCloZEi7+rX0uvm1P+AfXT/Y2Ja/3FvZ/+Min//YmBZ/2dm
+        Xv+Bf3X/k5GF/2BeV/9nZV3/k5CF/7u4qf9pZ1//X11W/5uYjP+Vkob/YF5W/2ZkXP+al4r/7ujV//Xw
+        2v/r5tG1fHpuEf///wAAAAAAAAAAAAAAAAAAAAAA////AJiViR7v7NzL9vLj//Ht3//u6tz/7uvd//Lu
+        4P/w7d7/8Oze//Xx4//18eL/8Oze//Ds3//28+X/+fXm//Ht3//t6tz/9/Pk//Tw4v/v693/8Ozd//bz
+        4//49OT/+PTk/+zo2a1raWEO////AAAAAAAAAAAAAAAAAAAAAAD///8Ak5GPGPLw7MP6+fX/+/n2//z6
+        9//9+/j//fz5//79+v/+/vv//v77//79+//+/vv//v77//7++//+/vv///78///+/P/+/vv//v77//7+
+        +//+/fv//f36//39+v/9/Pn/7+7rplNTUQz///8AAAAAAAAAAAAAAAAAAAAAAP///wCLiooU8O/uvPr5
+        +P/7+vn/+/v6//z8+//9/fz/9fX0/+bl5//39/b////////////////////////////5+vn/5eXm//Dw
+        8P/+/v7//////////////v7//v7+//7+/v/v7++eNDQzCv///wAAAAAAAAAAAAAAAAAAAAAA////AICA
+        fxHv7eu1+fj2//r49//6+fj/+/r5//Py7/+wsMn/W1qr/7Ozy//29vT/////////////////+vr5/8bG
+        1P9cXKn/lZW9/+7u7f////7///////////////7//v7+/+7u7pYKCgoHAAAAAAAAAAAAAAAAAAAAAAAA
+        AAD///8Abm5tDu3r6a349/X/+ff2//n49//w7uv/qqnH/y4twv8AAMT/MC+0/62ty//08/H///////j4
+        9//BwdP/Q0Ow/wEBqv8cHLL/lJTF/+7u7f/+/v7/////////////////7OzsjgAAAAbJyckAAAAAAAAA
+        AAAAAAAAAAAAAP///wBUVFML6ujmpvf18//49vT/8/Lu/6yrz/8rK9L/AADw/wAA8f8AANj/KyvG/6io
+        zv/s7Of/vLzT/z09vv8BAb7/AADC/wAAvv8bG7//l5fP//T08//////////////////q6uqFAAAABHBw
+        bwAAAAAAAAAAAAAAAAAAAAAA////ADIyMgnn5eOd9vTy//f28//f3eX/RUjh/wAA+v8AAP3/AAD4/wAA
+        8f8AAOX/KCjb/319x/85Oc3/AQHQ/wAAz/8AAMr/AADE/wAAwf8rK8v/0NDn/////v///////////ujo
+        6H0AAAADSEhIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwMDB+Xj4JT18/D/9/Xx/9/f6/9QWvT/EBr//wUI
+        //8AAPz/AAD4/wAA8v8BAfD/CAjs/wIC4v8AANv/AADV/wAAz/8AAMr/AADD/zIyyf/V1e7/////////
+        ///+/v795eXldQAAAAIREREAAAAAAAAAAAAAAAAAAAAAAMC+vQAAAAAF4uDdjPTy7//18/D/9fPw/8/R
+        7f9lbvb/Nz///x8i//8HCP3/AAD4/wAA8v8AAO7/AADn/wAA4f8AANv/AADV/wAAz/80NNH/wsLr//7+
+        /f////////////7+/vzl5eVtAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAampnAAAAAATe3dmD8/Ht//Tx
+        7v/18u//9/Tw/9bW7f9ze/T/VFv+/0ZI//8lJf3/DAz3/wEB8f8AAOz/AADn/wAA4f8AANv/PTza/8rK
+        7v////7//////////////////v7+++Tk5GUAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAA2NjYAAAAAA9vZ
+        1nvy7+z+8/Dt//Px7v/08u//9vTv/83N3/9bYt//Vl38/11f//9JSf3/LCz4/xAQ8v8CAuz/AADl/yYm
+        0f++vd7//v77//7+/v/+/v7////////////+/v754eHhXgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgI
+        CAAAAAAC2dbScvDt6v3y7+v/8vDs//Px7f/n5eH/mZe7/yMms/8/Su//b3X//2dp//9cXf3/TEz6/zEx
+        9f8TE+f/Fha3/4iIu//o6Of//Pz8//79/f///v7///////39/ffe3t5WAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAHX1dFq7+zo+/Hu6v/x7+v/5eLf/5SSwv8gJsH/N0ji/36N/f+DjP//eH7//25x
+        //9lZf3/W1v6/0tL9f8fH9//FRXD/4OCxv/m5ub//Pz6//79/f/+/v7//f399Nvb20////8AAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAdTRzWLu6+f68O3p/+7r5f+gnc//ICjX/0hi7v+esv7/o7L//5aj
+        //+Mlf//fIL//3Z4//9tbf3/Y2P7/1RU9v8kJOj/ExPY/4uK1P/z8/H//f38//39/P/8/Pvx1NTUSP//
+        /wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA0c3JWu3p5fjw7Oj/49/e/11p3/9be/n/wNT//8TT
+        //+3xv//rLn//46b/f92f/P/dnz8/3+B//92dv7/bGz6/11d9v8oKO//PT3k/9/e6f/9/Pr//Pz7//r6
+        +e3Ozs1B////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP///wDNysZS7Ojj9e/r5v/h4OH/hKvs/8ri
+        ///o8P//2eT//83a//+luP3/narw/9jY6P+jpu//fID8/4eJ//9+fv7/dXX7/15e9/9XVuz/3t3v//z7
+        +f/8+/r/+fj36cnIxzv///8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA////AMfEv0rq5uHy7enk/+7q
+        5f/T3eT/q87x/97t/v/w9v//vdH8/6a47f/l5On/9fLu/+7r7P+qrO3/gYb7/5GS//9/f/7/dHTz/8jH
+        7f/39vT/9fPy//Py8f/x8O/lvby7Nv///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8Awb25Q+nl
+        4O7s6OP/7enk/+7q5P/X3eP/rM3v/7jW+v+xxuz/5uXn//Pv6//y8Oz/9PHt/+/t7P+xs+3/gIX6/4WG
+        9v/Qzu3/+Pbz//X08v/r6ej/5+bk/+fm5dixsLAo////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//
+        /wC8ubQ85+Pe6uvm4f/r5+L/7Ojk/+7q5P/c4OT/wdPn/+fm5f/x7en/8O3q//Hu6//y7+z/8/Dt//Dt
+        7P/Fxe3/2Nfu//f08P/29fL/9fTy//Du6//x7+z55uTkf2RlZQn///8AAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAA////ALy4szPm4tzl6uXg/+rm4f/r5+L/7Ojj/+3p5P7v6uX+7uvm/u7r5/7v7Oj+8O3p/vHu
+        6v7x7uv+8vDs/vTy7f708u799PLv/fXz8P318/H98O3q/ePf2qyqp6QY////AAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAD///8AtLGsFt3Z02jf29Z14d3Xc+Le2XPi3tly4t7ZcOPf2nDk4Nxw5ODcbuXh
+        3W3l4t5t5uPfbObj4Grn5OFq5+Xhaufl4mjn5eNn6ObjZ+nn5Wfn5OJhz8vHJv///wB/fHgAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAA8AAAD8AAAAfgAAAH4AAAB+AAAAfgAAAH4AAAB+AAAAfgAAAH4AAAB+AA
+        AAfgAAAH4AAAB+AAAAfgAAAH4AAAB+AAAAfgAAAH4AAAB+AAAAfgAAAP4AAAD+AAAA/gAAAP8AAAD/AA
+        AA/wAAAP8AAAD/AAAA/wAAAf8AAAP/////8=
+</value>
+  </data>
+</root>

@@ -1,0 +1,12 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Local secrets and developer configuration
+.env
+.env.*
+!.env.example
+*.local.config
+*.secrets.config
