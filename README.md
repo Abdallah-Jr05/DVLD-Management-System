@@ -39,12 +39,12 @@ The solution follows a **three-tier architecture**. Each layer has a focused res
   <img src="docs/images/dvld-architecture.png" alt="DVLD three-tier architecture: Presentation Layer, Business Layer, Data Access Layer, and SQL Server" width="900" />
 </p>
 
-| Layer | Responsibility |
-|---|---|
-| **Presentation Layer** | Windows Forms screens, user interaction, and navigation. |
-| **Business Layer** | Business rules, validation, and coordination of application workflows. |
-| **Data Access Layer** | Database commands and queries through ADO.NET. |
-| **SQL Server** | Relational data storage for the application. |
+| Layer                  | Responsibility                                                         |
+| ---------------------- | ---------------------------------------------------------------------- |
+| **Presentation Layer** | Windows Forms screens, user interaction, and navigation.               |
+| **Business Layer**     | Business rules, validation, and coordination of application workflows. |
+| **Data Access Layer**  | Database commands and queries through ADO.NET.                         |
+| **SQL Server**         | Relational data storage for the application.                           |
 
 The intended request flow is:
 
@@ -52,14 +52,14 @@ The intended request flow is:
 
 ## Technology Stack
 
-| Technology | Role |
-|---|---|
-| C# | Application programming language |
-| .NET Framework 4.7.2 | Application runtime and framework |
-| Windows Forms (WinForms) | Desktop user interface |
-| Microsoft SQL Server | Relational database |
-| ADO.NET | Database connectivity and commands |
-| Visual Studio 2022 | Development environment |
+| Technology               | Role                               |
+| ------------------------ | ---------------------------------- |
+| C#                       | Application programming language   |
+| .NET Framework 4.7.2     | Application runtime and framework  |
+| Windows Forms (WinForms) | Desktop user interface             |
+| Microsoft SQL Server     | Relational database                |
+| ADO.NET                  | Database connectivity and commands |
+| Visual Studio 2022       | Development environment            |
 
 ## Getting Started
 
@@ -136,6 +136,16 @@ The architecture diagram above shows how these parts collaborate. Refer to the s
 
 This repository is intended as a **learning and portfolio project** demonstrating desktop application development, object-oriented design, layered architecture, and SQL Server integration. It is not presented as a production-ready government platform, and it has not been certified for use by a licensing authority.
 
+## Application Screenshots
+
+![Login Screen](docs/images/screenshots/login-screen.png)
+
+![Main Dashboard](docs/images/screenshots/main-dashboard.png)
+
+![People Management](docs/images/screenshots/people-management.png)
+
+![License Applications](docs/images/screenshots/license-applications.png)
+
 ## Author
 
 **Abdallah Jarwan**  
@@ -145,6 +155,6 @@ GitHub: [@Abdallah-Jr05](https://github.com/Abdallah-Jr05)
 
 <div align="center">
 
-*Built as a practical application of C#, WinForms, SQL Server, and layered software design.*
+_Built as a practical application of C#, WinForms, SQL Server, and layered software design._
 
 </div>
